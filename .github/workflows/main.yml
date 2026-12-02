@@ -12,7 +12,7 @@ jobs:
     env:
       greeting: hello
     steps:
-      - name: Greeting W.F
+      - name: "Greeting-W.F"
         run: echo "$greeting $firstname is using $cloud"
         env:
           firstname: ishaq
