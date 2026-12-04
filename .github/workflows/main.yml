@@ -10,13 +10,22 @@ env:
 
 
 jobs:
+  variable_con:
+    runs-on: ubuntu-latest
+    steps:
+      - name: vaiblecontext
+        run: |
+          echo "repository name : ${{ github.repository }}"
+          echo "WorkFlow Name : ${{ github.workflow }}"
+          echo " triggered by : ${{ github.triggering_actor}}"
+          
   greeting_job:
     runs-on: ubuntu-latest
-    env:
-      greeting: hello
-    steps:
-      - name: "Greeting-W.F"
-        env:
-          firstname: ishaq1
-        run: echo "$greeting $firstname is using $cloud his age is $age and the project id is ${{ vars.PROJECT_ID}}!"
+      env:
+        greeting: hello
+        steps:
+         - name: "Greeting-W.F"
+           env:
+            firstname: ishaq1
+            run: echo "$greeting $firstname is using $cloud his age is $age and the project id is ${{ vars.PROJECT_ID}}!"
   
