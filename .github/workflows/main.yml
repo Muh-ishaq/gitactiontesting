@@ -12,8 +12,11 @@ jobs:
     env:
       greeting: hello
     steps:
+      - age: "age of the person"
+        env:
+          age: 25
       - name: "Greeting-W.F"
         env:
           firstname: ishaq1
-        run: echo "$greeting $firstname is using $cloud"
+        run: echo "$greeting $firstname is using $cloud his age is $age"
   
