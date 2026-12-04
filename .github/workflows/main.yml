@@ -18,5 +18,5 @@ jobs:
       - name: "Greeting-W.F"
         env:
           firstname: ishaq1
-        run: echo "$greeting $firstname is using $cloud his age is $age"
+        run: echo "$greeting $firstname is using $cloud his age is $age and the project id is ${{ vars.PROJECT_ID}}"
   
