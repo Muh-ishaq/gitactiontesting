@@ -6,6 +6,8 @@ on:
 
 env:
   cloud : google-cloud
+  age: 25
+
 
 jobs:
   greeting_job:
@@ -16,6 +18,5 @@ jobs:
       - name: "Greeting-W.F"
         env:
           firstname: ishaq1
-          age: 25
         run: echo "$greeting $firstname is using $cloud his age is $age"
   
